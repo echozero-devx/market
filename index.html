@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🏪ISI-Market</title>
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <style>
+      .card-annonce {
+        transition: transform 0.2s;
+      }
+      .filtres-card {
+        background-color: #879dab;
+        border-radius: 15px;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container mt-4">
+      <h1 class="text-center text-primary">ISI-MARKET</h1>
+      <p class="text-center text-secondary">
+        Annonces étudiantes : livres, matériel, services, entraide
+      </p>
+
+      <div class="text-center mb-4">
+        <a href="formulaire.html" class="btn btn-lg btn-success"
+          >+ Déposer une annonce</a
+        >
+      </div>
+
+      <div class="filtres-card shadow-sm mb-4">
+        <h5>🔍 Filtrer les annonces</h5>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label>Recherche</label>
+            <input type="text" id="searchInput" class="form-control" />
+          </div>
+          <div class="col-md-3">
+            <label>Catégorie</label>
+            <select id="categorieFilter" class="form-select">
+              <option value="all">Toutes</option>
+              <option value="Livres">📘 Livres</option>
+              <option value="Materiel">🖥️ Matériel</option>
+              <option value="Services">🤝 Services</option>
+              <option value="Autres">Autres</option>
+            </select>
+          </div>
+          <div class="col-md-2">
+            <label>Prix min (FCFA)</label>
+            <input
+              type="number"
+              id="prixMin"
+              class="form-control"
+              placeholder="0"
+              min="0"
+              step="50"
+            />
+          </div>
+          <div class="col-md-2">
+            <label>Prix max (FCFA)</label>
+            <input
+              type="number"
+              id="prixMax"
+              class="form-control"
+              placeholder="0"
+              min="0"
+              step="50"
+            />
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="col-md-3">
+            <label>Trier par</label>
+            <select id="triSelect" class="form-select">
+              <option value="date_desc">Plus récent</option>
+              <option value="prix_asc">Prix croissant</option>
+              <option value="prix_desc">Prix décroissant</option>
+            </select>
+          </div>
+          <div class="col-md-9 text-end">
+            <span class="badge bg-secondary fs-6 p-2"
+              >📊 <span id="annoncesCount">0</span> annonce(s) affichée(s)</span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

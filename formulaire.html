@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Déposer une annonce</title>
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <style>
+      .preview-card {
+        background-color: #f8f9fa;
+        border-left: 4px solid #198754;
+      }
+      .error-message {
+        font-size: 0.8rem;
+        margin-top: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container mt-4 mb-5">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <a href="index.html" class="btn btn-outline-secondary">
+          Retour à l'accueil</a
+        >
+        <h1 class="text-primary m-0">🏪 ISI-MARKET</h1>
+        <div style="width: 100px"></div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="card shadow">
+            <div class="card-header bg-success text-white">
+              <h4 class="mb-0">📝 Déposer une nouvelle annonce</h4>
+            </div>
+            <div class="card-body">
+              <form id="annonceForm">
+                <div class="mb-3">
+                  <label for="titre" class="form-label"
+                    >Titre de l'annonce</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="titre"
+                    placeholder=""
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="description" class="form-label"
+                    >Description</label
+                  >
+                  <textarea
+                    class="form-control"
+                    id="description"
+                    rows="3"
+                    placeholder="Décrivez votre produit ......."
+                  ></textarea>
+                </div>
+
+                <div class="mb-3">
+                  <label for="categorie" class="form-label">Catégorie</label>
+                  <select class="form-select" id="categorie" required>
+                    <option value="">Sélectionnez une catégorie</option>
+                    <option value="Livres">📘Livres</option>
+                    <option value="Materiel">🖥️ Matériel</option>
+                    <option value="Services">🤝 Services</option>
+                    <option value="Autres">Autres</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="prix" class="form-label">Prix (FCFA)</label>
+                  <input
+                    type="number"
+                    class="form-control"
+                    id="prix"
+                    placeholder=""
+                    min="0"
+                    step="50"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="etat" class="form-label required">État</label>
+                  <select class="form-select" id="etat" required>
+                    <option value="">Selectionnez son etat</option>
+                    <option value="Neuf">Neuf</option>
+                    <option value="Bon état">Bon état</option>
+                    <option value="Usagé">Usagé</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label for="vendeur" class="form-label">Nom du vendeur</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="vendeur"
+                    placeholder="Votre nom ou pseudo"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="contact" class="form-label"
+                    >Contact (email ou téléphone)</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="contact"
+                    placeholder="ex: prenom@isi.sn ou 77 123 45 67"
+                  />
+                </div>
+                <div class="d-flex gap-2 mt-4">
+                  <button type="submit" class="btn btn-success">
+                    💾 Publier l'annonce
+                  </button>
+                  <button type="button" class="btn btn-outline-danger">
+                    🔄 Réinitialiser
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
